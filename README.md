@@ -1,6 +1,6 @@
 ## Hi there, Simon here 👋
 
-Software Engineer | MSc Cybersecurity Graduate | Mandarin Chinese teacher.
+Software Engineer | AI Researcher | Mandarin Chinese teacher.
 
 - I just concluded a [sustainability travel application for the University of Sunderland Sustainability Team](https://github.com/simon200ok/sustainable-travel-frontend) and a research project titled [Mandarin-English Prompt Injection Detection Layer for LLM applications](https://github.com/simon200ok/mandeng-prompt-injection-dectlayer).
 - I am currently working on a sustainability project titled Space to Grow and an [eCommerce platform for a Footwear Business](https://github.com/Makky-S-Enterprise/makky-ecommerce-frontend.git)
